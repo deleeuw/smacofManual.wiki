@@ -1,6 +1,5 @@
-smacofNM
-
-smacofNM (for non-metric) differs from smacofRR in the input phase of the frontend and in the second phase of the engine. It handles different forms of non-metric input. These are
+smacofNM (for non-metric) differs from smacofRR in the input phase of the frontend and in the second phase of the engine. It handles
+different forms of non-metric input. These are
 
 -- paired comparisons (of dissimilarities, i.e. pick 1/2 data)
 -- three versions of the method of triads
