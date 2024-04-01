@@ -1,13 +1,13 @@
 smacofNM (for non-metric) differs from smacofRR in the input phase of the frontend and in the second phase of the engine. It handles
 different forms of non-metric input. These are
 
--- paired comparisons (of dissimilarities, i.e. pick 1/2 data)
--- three versions of the method of triads
+1. paired comparisons (of dissimilarities, i.e. pick 1/2 data)
+2. three versions of the method of triads
    a. rank 3/3:what is the largest similarity of the three stimulus pairs and what is the smallest
    b. pick 1/3:what is the largest similarity of the three pairs
    c. pick 1/2:which if i and j is more similar to k (the hub stimulus)
--- conditional rank orders, rank n/n
--- full rank order, rank m/m with m = n(n-1)/2
+3. conditional rank orders, rank n/n
+4. full rank order, rank m/m with m = n(n-1)/2
 
 For each of these input forms there is a data generating function and a specialized monotone regression
 function. The data generating functions for paired comparisons and triads are interactive and graphical,
