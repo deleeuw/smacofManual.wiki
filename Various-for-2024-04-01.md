@@ -3,9 +3,9 @@ different forms of non-metric input. These are
 
 1. paired comparisons (of dissimilarities, i.e. pick 1/2 data)
 2. three versions of the method of triads
-   a. rank 3/3:what is the largest similarity of the three stimulus pairs and what is the smallest
-   b. pick 1/3:what is the largest similarity of the three pairs
-   c. pick 1/2:which if i and j is more similar to k (the hub stimulus)
+   1. rank 3/3:what is the largest similarity of the three stimulus pairs and what is the smallest
+   2. pick 1/3:what is the largest similarity of the three pairs
+   3. pick 1/2:which if i and j is more similar to k (the hub stimulus)
 3. conditional rank orders, rank n/n
 4. full rank order, rank m/m with m = n(n-1)/2
 
