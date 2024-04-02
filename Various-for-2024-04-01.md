@@ -15,10 +15,13 @@ i.e. the alternatives are shown as triangles with lines or pairs of lines and th
 the response of the subject. Two versions: either all combinations are shown or a random sample of
 triads or pairs is shown. Presentations of stimuli are randomized both between and within presentations.
 Triads can be replicated within subjects and different subjects can be combined to a single dataset.
+Both triads and paired comparison are forced choice. I may add the possibility of "don't know", 
+or "equal", or "skip" responses.
+
 
 Data generation for full rank orders can take a symmetric matrix, a dist structure, or a vector (row-major)
-as input. It sorts the data and transforms them to ranks. For conditional e=rabk orders it is a square 
-matrix or a vector (row-major), In each iteration  we one of n straightforward monotone regressions (with the three
+as input. It sorts the data and transforms them to ranks. For conditional rank orders it is a square 
+matrix or a vector (row-major), In each iteration we do one or n monotone regressions (with the three
 options for ties). 
 
 This is all very old school, of course, and I do not know if there are still people around collecting 
